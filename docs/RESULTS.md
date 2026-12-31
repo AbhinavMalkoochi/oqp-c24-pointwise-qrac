@@ -20,9 +20,9 @@ This document states what is known here about pointwise decoding of quantum rand
 
 ## 1. Conventions and duality
 
-Words are written with signs, $x\in\lbrace 1,-1\rbrace^n$. A code on $D=2^m$ dimensions consists of density operators $\rho_x$ and Hermitian contractions $A_i$ with $x_i\operatorname{Tr}(A_i\rho_x)\ge b$ for every $x$ and $i$, where $b=2p-1$. We write $\varepsilon=1-p$ and $\lambda=n\varepsilon$. A POVM $(Q_y)$ indexed by words has the error and the bias
+Words are written with signs, $x\in\lbrace 1,-1\rbrace^n$. A code on $D=2^m$ dimensions consists of density operators $\rho_x$ and Hermitian contractions $A_i$ with $x_i\mathrm{Tr}(A_i\rho_x)\ge b$ for every $x$ and $i$, where $b=2p-1$. We write $\varepsilon=1-p$ and $\lambda=n\varepsilon$. A POVM $(Q_y)$ indexed by words has the error and the bias
 
-$$L_{xi}=\sum_{y:y_i\ne x_i}\operatorname{Tr}(Q_y\rho_x),\qquad t_{xi}=1-2L_{xi}.$$
+$$L_{xi}=\sum_{y:y_i\ne x_i}\mathrm{Tr}(Q_y\rho_x),\qquad t_{xi}=1-2L_{xi}.$$
 
 These are `C24.bitError` and `C24.bias` in Lean. The conjectured bound $L_{xi}\le 2p(1-p)$ is equivalent to $t_{xi}\ge b^2$, since $4p(1-p)=1-b^2$.
 
@@ -32,7 +32,7 @@ For a fixed code let $E$ be the minimum over POVMs of $\max_{x,i}L_{xi}$. Then $
 
 $$Y\succeq\sum_{x,i}w_{xi}x_iy_i\rho_x\qquad\text{for every } y.$$
 
-Every POVM then has a pair $(x,i)$ with $t_{xi}\le\operatorname{Tr}Y$, by multiplying with $Q_y$, taking traces and summing over $y$. Semidefinite duality shows that the best such bound is exact. All finite lower bounds on errors in this document come from explicit $(w,Y)$, and they apply to every POVM on the full space.
+Every POVM then has a pair $(x,i)$ with $t_{xi}\le\mathrm{Tr}(Y)$, by multiplying with $Q_y$, taking traces and summing over $y$. Semidefinite duality shows that the best such bound is exact. All finite lower bounds on errors in this document come from explicit $(w,Y)$, and they apply to every POVM on the full space.
 
 **Two facts used throughout.** Simultaneous bias $b/\sqrt n$ is always possible, so the bound of the conjecture holds for $0\le b\le 1/\sqrt n$. *[Lean: `C24.universal_sqrt_bias`, `C24.pointwiseConjectureAt_sqrt`.]* For $p\ge1/2$ one POVM has expected Hamming distance at most $2np(1-p)$ on every word, which is Theorem 3 of Lin and de Wolf. *[Lean: `C24.universal_hamming_povm`.]* The first fact follows for reflections $A_i$ from the POVM $Q_y=2^{-n-1}(I+n^{-1/2}\sum_iy_iA_i)^2$ and in general by dilation. Rødgaard obtained the guaranteed bias region of this kind earlier.
 
@@ -160,7 +160,7 @@ $$\frac{1-4\sqrt\varepsilon-2\varepsilon}{1+2\sqrt{n\varepsilon}}.$$
 
 *[Lean: `C24.one_sided_filter`.]*
 
-The proof of Theorem 6.2 starts from the pretty good measurement for a prior on words, with signed marginals $B_i$. The differences $D_i=A_i-B_i$ satisfy $\operatorname{Tr}(MD_iMD_i)\le4\varepsilon$ with $M$ the square root of the average state. One can choose non-Hermitian $R_i$ with $R_i+R_i^{\ast}=2D_i$ whose second moment in the average state is no larger. By minimax a single choice works for all words, and $T=\sum_iR_i^{\ast}R_i$ has expectation at most $4n\varepsilon$ in every $\rho_x$. The POVM is a congruence of $(I+u\sum_iy_iR_i)^{\ast}(I+u\sum_iy_iR_i)$ by a function of $T$.
+The proof of Theorem 6.2 starts from the pretty good measurement for a prior on words, with signed marginals $B_i$. The differences $D_i=A_i-B_i$ satisfy $\mathrm{Tr}(MD_iMD_i)\le4\varepsilon$ with $M$ the square root of the average state. One can choose non-Hermitian $R_i$ with $R_i+R_i^{\ast}=2D_i$ whose second moment in the average state is no larger. By minimax a single choice works for all words, and $T=\sum_iR_i^{\ast}R_i$ has expectation at most $4n\varepsilon$ in every $\rho_x$. The POVM is a congruence of $(I+u\sum_iy_iR_i)^{\ast}(I+u\sum_iy_iR_i)$ by a function of $T$.
 
 For comparison, Lin and de Wolf's Theorem 3 gives error at most $2np(1-p)$, and Rødgaard's word measurement in `separating-questions` with minimax gives $(1+\sqrt{1-1/n})n(1-p)$. The latter is smaller than $2np(1-p)$ exactly when $p>\frac12(1+\sqrt{1-1/n})$. All three bounds are linear in $\lambda$ at small $\lambda$, with limiting coefficients 1, 2 and 2 respectively.
 

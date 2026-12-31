@@ -12,7 +12,7 @@ An `(n, m, p)` quantum random access code assigns to every word `x ∈ {0,1}ⁿ`
 
 **Conjecture 1 (Lin and de Wolf).** For every `(n, m, p)` quantum random access code there is one POVM `(Q_y)`, `y ∈ {0,1}ⁿ`, such that for every word `x` and every position `i`
 
-$$\sum_{y:y_i\ne x_i}\operatorname{Tr}(Q_y\rho_x)\le 2p(1-p).$$
+$$\sum_{y:y_i\ne x_i}\mathrm{Tr}(Q_y\rho_x)\le 2p(1-p).$$
 
 | Symbol | Meaning |
 | --- | --- |
