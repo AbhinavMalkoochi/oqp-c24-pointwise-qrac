@@ -33,9 +33,9 @@ All statements above are proved in Lean. The repository also contains exact rati
 
 ### Fixed link to the source
 
-https://github.com/AbhinavMalkoochi/oqp-c24-pointwise-qrac/tree/v1.0.0
+https://github.com/AbhinavMalkoochi/oqp-c24-pointwise-qrac/tree/v1.0.1
 
-Commit: `80b0b3546e3b360e0231e33444757dbfd2ce3dcb`
+Commit: `cd3aabe306dfbc89cf0e84e3d9941f48d5d450ca`
 
 ### Lean formalization
 
