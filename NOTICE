@@ -1,0 +1,28 @@
+Pointwise decoding of quantum random access codes (OQP C24)
+Copyright (c) 2026 Abhinav Malkoochi
+
+Original material in this repository is licensed under the MIT License. See
+LICENSE.
+
+This repository includes material from the project "oqm-c24" by B. Kuprel,
+https://github.com/Kuprel/oqm-c24, commit d1830acbfd03, licensed under the
+Apache License, Version 2.0. The following files remain under that license.
+Its text is in lean/LICENSE-APACHE.
+
+  lean/reference/Challenge.lean
+      Unmodified copy of lean/Challenge.lean from that commit.
+
+  lean/Defs.lean
+      Contains the problem definitions IsPOVM, IsQRAC, bitError, bias and
+      PointwiseConjectureAt from that project. The five declarations are
+      byte-identical to those in lean/reference/Challenge.lean. Changes: the
+      file is arranged as a library module, and definitions and basic lemmas
+      for pure states were added.
+
+  lean/Pure/Kuprel.lean
+      Clifford algebra tools adapted from that project. Changes: excerpts of
+      several modules were combined and unrelated results omitted. The
+      reference to "LICENSE" in its header means lean/LICENSE-APACHE.
+
+The counterexample formalized in that project is due to R. B. Roedgaard,
+https://github.com/FSD-roedgaard/fsd-research.

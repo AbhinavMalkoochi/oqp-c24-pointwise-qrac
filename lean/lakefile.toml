@@ -1,0 +1,28 @@
+name = "C24"
+version = "0.1.0"
+defaultTargets = ["Pure", "Wave2", "Frontier", "FrontierB"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Pure"
+roots = ["Defs", "Pure"]
+globs = ["Defs", "Pure", "Pure.+"]
+
+[[lean_lib]]
+name = "Wave2"
+roots = ["Wave2"]
+globs = ["Wave2", "Wave2.+"]
+
+[[lean_lib]]
+name = "Frontier"
+roots = ["Frontier"]
+globs = ["Frontier", "Frontier.+"]
+
+[[lean_lib]]
+name = "FrontierB"
+roots = ["FrontierB"]
+globs = ["FrontierB", "FrontierB.+"]
