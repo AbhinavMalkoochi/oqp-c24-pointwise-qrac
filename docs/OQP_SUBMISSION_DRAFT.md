@@ -1,6 +1,5 @@
 <!-- Draft text for an issue in jpbruneton/open_quantum_problems.
-Suggested title: [C24]: Pointwise decoding of quantum random access codes at p > 3/4, for pure states, for smaller memories and for several copies
-Replace the commit placeholder before posting. -->
+Suggested title: [C24]: Pointwise decoding of quantum random access codes at p > 3/4, for pure states, for smaller memories and for several copies -->
 
 ### Catalogue entry
 
@@ -36,7 +35,7 @@ All statements above are proved in Lean. The repository also contains exact rati
 
 https://github.com/AbhinavMalkoochi/oqp-c24-pointwise-qrac/tree/v1.0.0
 
-Commit: <PINNED_COMMIT_SHA>
+Commit: `80b0b3546e3b360e0231e33444757dbfd2ce3dcb`
 
 ### Lean formalization
 
