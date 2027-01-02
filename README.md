@@ -176,7 +176,6 @@ Recorded results for the sources in this repository:
 | [`lean/reference/`](lean/reference/README.md) | Upstream statement file, kept for comparison of definitions |
 | [`certificates/`](certificates/README.md) | Exact-arithmetic certificates and their verifier |
 | [`docs/RESULTS.md`](docs/RESULTS.md) | Mathematical exposition of all results with their scope |
-| [`docs/OQP_SUBMISSION_DRAFT.md`](docs/OQP_SUBMISSION_DRAFT.md) | Draft contribution to the Open Quantum Problems catalogue |
 
 ## AI-use statement
 
